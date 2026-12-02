@@ -26,7 +26,7 @@ Former Graphic Designer and worked as a WISP Customer Support Representative. Cu
 
 🖥️ Tech Essentials: ![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC%20Assembly-cf222e?style=flat-square) ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-cf222e?style=flat-square) ![Operating Systems](https://img.shields.io/badge/Operating%20Systems-cf222e?style=flat-square) ![BIOS/UEFI](https://img.shields.io/badge/BIOS%2FUEFI-cf222e?style=flat-square)
 
-🌐 Networking & Security: ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-cf222e?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-cf222e?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-cf222e?style=flat-square)
+🌐 Networking & Security: ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-cf222e?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-cf222e?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-cf222e?style=flat-square) ![Cambium Network Equipment] (https://img.shields.io/badge/TCP%2FIP-cf222e?style=flat-square)
 
 ---
 
