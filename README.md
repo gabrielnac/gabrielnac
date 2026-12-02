@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
+Former Graphic Designer and worked as a WISP Customer Support Representative. Currently an IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
 
 ---
 
