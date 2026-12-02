@@ -8,7 +8,7 @@
 
 **Gabriel Cobos**
 
-*Graphic Designer*
+*Graphic Designer* *ITSA Student*
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gncobos) [![GITHUB](https://img.shields.io/badge/GITHUB-%40gabrielnac-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrielnac) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielncobos@outlook.com)
 
