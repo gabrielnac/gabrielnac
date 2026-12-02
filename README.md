@@ -8,7 +8,7 @@
 
 **Gabriel Cobos**
 
-*Graphic Designer*
+*Graphic Designer* |  *ITSA Student*
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gncobos) [![GITHUB](https://img.shields.io/badge/GITHUB-%40gabrielnac-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrielnac) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielncobos@outlook.com)
 
@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
+Former Graphic Designer and WISP Customer Support Representative. Current IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
 
 ---
 
@@ -26,9 +26,8 @@ IT Student passionate about bridging the gap between complex technology and ever
 
 🖥️ Tech Essentials: ![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC%20Assembly-cf222e?style=flat-square) ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-cf222e?style=flat-square) ![Operating Systems](https://img.shields.io/badge/Operating%20Systems-cf222e?style=flat-square) ![BIOS/UEFI](https://img.shields.io/badge/BIOS%2FUEFI-cf222e?style=flat-square)
 
-🌐 Networking & Security: ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-cf222e?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-cf222e?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-cf222e?style=flat-square)
+🌐 Networking & Security: ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-cf222e?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-cf222e?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-cf222e?style=flat-square) ![Cambium Network Equipment](https://img.shields.io/badge/Cambium%20Network%20Equipment-cf222e?style=flat-square)
 
-🛠️ Other Skills: ![Cambium Network Equipment](https://img.shields.io/badge/Cambium%20Network%20Equipment-cf222e?style=flat-square)
 
 ---
 
